@@ -1,11 +1,11 @@
 meta:
-  title: franrose 
-  description: franrose website
+  title: medirae 
+  description: medirae website
 
 user:
   username-prefix: its
-  username: '<span style="color: #4c6349;">f</span>ran<span style="color: #4c6349;">r</span>ose'
-  name: Mehdi Rafee
+  username: '<span style="color: #4c6349;">m</span>edi<span style="color: #4c6349;">r</span>ae'
+  name: Medi Rafiei
   short-description: '<span style="color: #d1443d;">enthusiastic</span> • <span style="color: #e38b3d;">adventurous</span>'
   title: programmer
 
@@ -23,7 +23,7 @@ about:
     Anyhow, let's get going with the professional button-pressing, shall we?
 
 footer:
-  quote: 'To be a fruitful field is to let no experience rot in vain:<br>all suffering ferment into becoming. <span style="color: #b06363;">&Friedrich Nietzsche</span>'
+  quote: 'The glory is not in never falling,<br>but in rising every time you fall. <span style="color: #b06363;">&Confucius</span>'
 
 theme: jekyll-github-pages
-theme-version: 0.1.12
+theme-version: 0.1.13
